@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch 3D - Memorama de Bloques (20 Pares)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="scratch-header">
+        <div class="logo-3d-wrapper">
+            <div class="cat-badge-3d">🐱</div>
+            <h1 class="title-3d">
+                <span class="scratch-text">SCRATCH</span>
+                <span class="tag-3d">BLOQUES 3D</span>
+            </h1>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-pill pill-blue">
+                <span>🎯 Intentos:</span>
+                <strong id="moves">0</strong>
+            </div>
+            <div class="stat-pill pill-purple">
+                <span>⭐ Pares:</span>
+                <strong id="pairs">0 / 20</strong>
+            </div>
+            <button id="restart-btn" class="green-flag-btn">🚩 ¡Empezar!</button>
+        </div>
+    </header>
+
+    <main class="viewport">
+        <div id="game-board" class="board"></div>
+    </main>
+
+    <!-- Modal de Victoria -->
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="trophy-anim">🏆🐱🎉</div>
+            <h2>¡Proyecto Terminado!</h2>
+            <p>¡Increíble! Conectaste los 20 bloques de Scratch.</p>
+            <p class="final-score">Lo lograste en <strong id="final-moves">0</strong> intentos.</p>
+            <button id="play-again-btn" class="green-flag-btn">🚩 Jugar Otra Vez</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
